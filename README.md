@@ -17,15 +17,6 @@ I'm a Computer Science graduate passionate about building modern web application
 * REST APIs
 * Git & GitHub
 
-## 📌 Current Project
-
-* PDF to Data Platform (Internship Project)
-
-## 🌱 Currently Learning
-
-* Advanced Spring Boot
-* Microservices
-
 ## 📂 Featured Projects
 
 * Portfolio Website
